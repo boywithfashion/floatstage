@@ -42,8 +42,8 @@ export const beats = [
     caption: { side: 'right', title: 'Speakers with some swagger.', text: 'Every scene opens as a circle from the object itself.' } },
   { word: 'WHOLE', object: 'headset', background: '#0f7a5a', ink: '#eafff6', pose: { x: .16, y: .04, zoom: 1.1, tilt: .1, turn: -.55, roll: -.08 }, mobile: { zoom: .95 }, spin: 0,
     caption: { title: 'Start with it in one piece.', text: 'Then scroll once more.' } },
-  { word: 'APART', object: 'headset', background: '#07261d', ink: '#d9fff0', wordColor: '#12b886', dust: '#7dffd0', rim: '#7dffd0', pose: { x: .08, y: 0, zoom: .84, tilt: .16, turn: -.4, explode: 1 }, mobile: { zoom: .66, y: .16 },
+  { word: 'APART', object: 'headset', background: '#07261d', ink: '#d9fff0', wordColor: '#12b886', dust: '#7dffd0', rim: '#7dffd0', pose: { x: .08, y: 0, zoom: .84, tilt: .16, turn: -.4, explode: 1 }, mobile: { x: -.03, y: .16, zoom: .48 },
     caption: { title: 'Then pull it to pieces.', text: 'If your model has separate parts, they can fly.' } },
-  { word: 'YOURS', object: ['headset', 'can', 'camera'], background: '#f4eee2', ink: '#1c1611', wordColor: '#ff5a1f', pose: { y: .1, zoom: .9 }, spread: .54, scale: .78, mobile: { y: .12, zoom: 1, spread: .62, scale: .55 },
+  { word: 'YOURS', object: ['headset', 'can', 'camera'], background: '#f4eee2', ink: '#1c1611', wordColor: '#ff5a1f', pose: { y: .1, zoom: .9 }, spread: .54, scale: .78, mobile: { x: .04, y: .14, zoom: .86, spread: .64, scale: .5 },
     caption: { side: 'center', title: 'Now put yours here.', html: '<div class="row"><a class="pill solid" href="#playground">Try the playground</a><a class="pill" href="#code">See the code</a></div>' } },
 ];
