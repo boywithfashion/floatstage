@@ -1,0 +1,50 @@
+{
+  "name": "floatstage",
+  "version": "0.1.0",
+  "description": "Scroll-driven 3D product stories for the web: photoreal objects that float, turn and fly apart in front of giant type.",
+  "license": "MIT",
+  "author": "Avonyx Studio",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./style.css": "./src/style.css"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "threejs",
+    "webgl",
+    "3d",
+    "scroll",
+    "scrollytelling",
+    "landing-page",
+    "product",
+    "animation"
+  ],
+  "scripts": {
+    "dev": "vite demo",
+    "build": "vite build demo",
+    "preview": "vite preview demo",
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "three": ">=0.160.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/anybody": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "lenis": "^1.3.32",
+    "three": "^0.188.0",
+    "vite": "^8.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boywithfashion/floatstage.git"
+  }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>floatstage: 3D scroll stories for any product</title>
+<meta name="description" content="An open-source starter for 3D product pages. Photoreal objects float, turn and fly apart in front of giant type as you scroll.">
+<meta name="theme-color" content="#ff5a1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ff5a1f'/%3E%3Ccircle cx='16' cy='13' r='6' fill='%23fff'/%3E%3Cellipse cx='16' cy='25' rx='6' ry='1.6' fill='%23a32c00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="loader" role="status"><span class="sr">Loading</span><b id="pct" aria-hidden="true">0</b></div>
+<header id="top">
+  <a class="logo" href="#story"><i></i>floatstage</a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#playground">Playground</a><a href="#code">Code</a></nav>
+  <a class="pill" data-repo href="#">GitHub</a>
+</header>
+<main>
+  <h1 class="sr">floatstage: 3D scroll stories for any product</h1>
+  <div id="story"></div>
+
+  <div class="ticker" aria-hidden="true"><div></div><div></div></div>
+
+  <section id="how"><div class="pin"><div class="track">
+    <div class="intro"><h2>A page like this is four small steps.</h2></div>
+    <article style="--c:#ffc61a;--i:#241900"><b>Pick</b><p>Any GLB file, or an object you build in three.js. It is centred, sized and lit for you.</p></article>
+    <article style="--c:#2b3cff;--i:#fff"><b>Write</b><p>One word, one colour and a line of text for each scene. That list is the whole page.</p></article>
+    <article style="--c:#0f5a43;--i:#eafff6"><b>Pose</b><p>Zoom in on a lens. Move it aside. Pull it to pieces. Scrolling eases between your poses.</p></article>
+    <article style="--c:#ff5a1f;--i:#2a0c00"><b>Ship</b><p>Plain files with no server. The object rests when it is off screen, so batteries last.</p></article>
+  </div></div></section>
+
+  <section id="playground">
+    <div class="play-text">
+      <h2>Move it. Copy it.</h2>
+      <p>Drag the sliders until it looks right, then paste the scene into your page.</p>
+      <div class="picks" role="group" aria-label="Object"></div>
+      <div class="sliders"></div>
+      <div class="snippet"><pre tabindex="0" aria-label="Scene code"><code id="out"></code></pre><button class="pill" type="button" data-copy="out">Copy scene</button></div>
+    </div>
+    <div class="play-stage"><div id="play"></div></div>
+  </section>
+
+  <section id="code">
+    <h2>The smallest story you can make.</h2>
+    <div class="snippet big"><pre tabindex="0" aria-label="Example code"><code id="mini"></code></pre><button class="pill" type="button" data-copy="mini">Copy code</button></div>
+  </section>
+</main>
+<footer>
+  <p class="huge" aria-hidden="true">Float on.</p>
+  <div class="foot"><p>Free to use, including for client work. MIT license.</p><p>Models from <a href="https://polyhaven.com">Poly Haven</a> (CC0). Made by Avonyx Studio.</p><a class="pill" data-repo href="#">Get it on GitHub</a></div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
