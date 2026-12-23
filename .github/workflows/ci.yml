@@ -17,3 +17,23 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist-demo
+
+  # Puts the demo online after the tests pass on main.
+  deploy:
+    if: github.event_name == 'push'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    concurrency: pages
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

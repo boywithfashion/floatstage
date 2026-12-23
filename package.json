@@ -2,6 +2,7 @@
   "name": "floatstage",
   "version": "0.1.0",
   "description": "Scroll-driven 3D product stories for the web: photoreal objects that float, turn and fly apart in front of giant type.",
+  "homepage": "https://boywithfashion.github.io/floatstage/",
   "license": "MIT",
   "author": "Avonyx Studio",
   "type": "module",

@@ -2,11 +2,13 @@
 
 Scroll-driven 3D product stories for the web. Photoreal objects float, turn and fly apart in front of giant type.
 
+**[Open the live demo](https://boywithfashion.github.io/floatstage/)**
+
 ![Four scenes from the demo: a floating can, a camera close-up, a boombox and a headset in pieces](docs/preview.jpg)
 
 You describe the page as a list of scenes. floatstage handles the 3D, the scrolling, the lighting, the floating motion, the colour changes and the phone layout.
 
-## Try the demo
+## Run it on your computer
 
 You need [Node.js](https://nodejs.org) 22 or newer.
 
